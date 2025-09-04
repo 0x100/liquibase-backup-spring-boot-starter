@@ -2,10 +2,10 @@ package ru.ilysenko.liquibase.backup.component;
 
 import com.zaxxer.hikari.HikariConfig;
 import com.zaxxer.hikari.HikariDataSource;
+import jakarta.annotation.PostConstruct;
 import lombok.RequiredArgsConstructor;
 import ru.ilysenko.liquibase.backup.properties.SpringDataSourceProperties;
 
-import javax.annotation.PostConstruct;
 import javax.sql.DataSource;
 import java.sql.Connection;
 import java.sql.SQLException;
